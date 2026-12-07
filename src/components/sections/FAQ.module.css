@@ -1,1 +1,7 @@
+.section { background: var(--color-surface-muted); }
 .content { display: flex; flex-direction: column; gap: var(--section-content-gap); }
+.content > div {
+  border-top: 1px solid var(--color-border);
+  padding-top: var(--space-5);
+}
+.content p { color: var(--color-text-muted); }

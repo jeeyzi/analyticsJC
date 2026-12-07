@@ -10,7 +10,10 @@ export function Header({ navigationReady = false }: { navigationReady?: boolean 
     <header className={styles.header}>
       <Container>
         <div className={styles.row}>
-          <Link className={styles.identity} href="/#inicio">{site.identity}</Link>
+          <Link className={styles.identity} href="/#inicio">
+            <span className={styles.mark} aria-hidden="true">{site.brand.monogram}</span>
+            {site.identity}
+          </Link>
           {navigationReady && <HeaderNavigation />}
         </div>
       </Container>

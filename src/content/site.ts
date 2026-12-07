@@ -5,6 +5,12 @@ export const site = {
   title: "José Cubillo · Digital Analytics & Tracking",
   description: "Conectamos campañas, CRM y resultados comerciales.",
   skipLink: "Saltar al contenido",
+  brand: {
+    monogram: "JC",
+    journeyTitle: "Recorrido de un lead",
+    journeyStages: ["Campaña", "Lead en el sitio", "Oportunidad en CRM", "Venta cerrada"],
+    exampleLeadId: "L-1042",
+  },
   navigation: {
     links: [
       { label: "Solución", href: "#solucion" },

@@ -1,18 +1,24 @@
 :root {
   color-scheme: light;
-  --color-bg: #F8FAFC;
+  --color-bg: #FFFFFF;
   --color-surface: #FFFFFF;
-  --color-surface-muted: #EEF2F6;
-  --color-text: #17212B;
-  --color-text-muted: #526171;
-  --color-primary: #1D4ED8;
-  --color-primary-hover: #1E40AF;
-  --color-primary-active: #1E3A8A;
-  --color-primary-soft: #EFF6FF;
-  --color-accent: #0F766E;
-  --color-accent-soft: #F0FDFA;
-  --color-border: #D6DEE7;
+  --color-surface-muted: #F4F6FC;
+  --color-text: #101B2D;
+  --color-text-muted: #4B5870;
+  --color-primary: #0025D9;
+  --color-primary-hover: #001CB5;
+  --color-primary-active: #17357A;
+  --color-primary-soft: #E9EEFF;
+  --color-accent: var(--color-primary);
+  --color-accent-soft: var(--color-primary-soft);
+  --color-border: #D8E0EF;
   --color-border-control: #64748B;
+  --color-border-on-primary: #91A5FF;
+  --color-focus: #17357A;
+  --color-dark: #000000;
+  --color-dark-panel: #15171B;
+  --color-dark-border: #464A55;
+  --color-dark-muted: #C5C9D2;
   --color-success: #166534;
   --color-success-soft: #F0FDF4;
   --color-error: #B91C1C;
@@ -33,46 +39,59 @@
   --space-18: 4.5rem;
   --space-24: 6rem;
   --radius-control: 6px;
-  --radius-card: 10px;
+  --radius-card: 1.25rem;
   --radius-node: 6px;
   --radius-badge: 4px;
-  --font-h1: 2.25rem;
+  --radius-action: 999px;
+  --radius-brand-mark: 0.625rem;
+  --radius-trace: 1.625rem;
+  --radius-trace-dark: 1.5rem;
+  --font-h1: 2.75rem;
+  --font-h2-dark: 2.75rem;
   --font-h2: 1.75rem;
-  --font-h3: 1.375rem;
-  --font-lead: 1.125rem;
+  --font-h3: 1.25rem;
+  --font-lead: 1rem;
   --font-body: 1rem;
   --font-ui: 1rem;
   --font-caption: 0.875rem;
-  --font-mono: ui-monospace, SFMono-Regular, Consolas, "Liberation Mono", monospace;
-  --container-max: 75rem;
+  --font-brand: "SF Pro Display", -apple-system, "Segoe UI", var(--font-inter), system-ui, sans-serif;
+  --font-mono: "Liberation Mono", ui-monospace, SFMono-Regular, Consolas, monospace;
+  --container-max: 76rem;
   --reading-max: 47.5rem;
   --form-max: 40rem;
-  --page-gutter: 1.25rem;
+  --page-gutter: clamp(0.75rem, 6vw, 1.375rem);
   --grid-columns: 4;
   --grid-gap: 1rem;
   --section-padding: 3.5rem;
   --hero-padding: 2.5rem;
   --section-content-gap: 1.5rem;
   --panel-padding: 1.5rem;
-  --shadow-menu: 0 8px 24px rgb(23 33 43 / 10%);
-  --focus-ring: 0 0 0 2px var(--color-surface), 0 0 0 5px var(--color-primary);
+  --shadow-menu: 0 8px 24px rgb(16 27 45 / 10%);
+  --focus-ring: 0 0 0 2px var(--color-surface), 0 0 0 5px var(--color-focus);
   --motion-duration: 150ms;
   --motion-easing: ease-out;
 }
 
+@media (width > 30rem) {
+  :root { --font-h1: 3.25rem; }
+}
+
 @media (min-width: 48rem) {
   :root {
-    --font-h1: clamp(2.75rem, 4.5vw, 3.5rem);
-    --font-h2: clamp(2rem, 3.2vw, 2.5rem);
-    --font-h3: 1.5rem;
-    --font-lead: 1.25rem;
-    --font-body: 1.125rem;
+    --font-h2: clamp(2rem, 3.2vw, 2.75rem);
     --page-gutter: 2rem;
     --grid-columns: 8;
     --grid-gap: 1.5rem;
     --section-padding: 4.5rem;
     --hero-padding: 3.5rem;
     --section-content-gap: 2rem;
+  }
+}
+
+@media (width > 60rem) {
+  :root {
+    --font-h1: 4rem;
+    --font-h2-dark: 3.25rem;
   }
 }
 
@@ -85,5 +104,12 @@
     --hero-padding: 4.5rem;
     --section-content-gap: 2.5rem;
     --panel-padding: 2rem;
+  }
+}
+
+@media (min-width: 75rem) {
+  :root {
+    --font-h1: 5rem;
+    --font-h2-dark: 4rem;
   }
 }

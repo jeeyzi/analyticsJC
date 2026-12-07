@@ -23,10 +23,13 @@
   min-height: 3rem;
   min-width: 2.75rem;
   font-size: var(--font-ui);
-  font-weight: 500;
+  color: var(--color-text);
+  font-weight: 600;
   line-height: 1.5;
   overflow-wrap: anywhere;
+  text-decoration: none;
 }
+.link:hover, .link:focus-visible { text-decoration: underline; }
 .cta { width: 100%; }
 @media (min-width: 64rem) {
   .toggle { display: none; }

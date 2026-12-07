@@ -6,7 +6,7 @@ import styles from "./FAQ.module.css";
 
 export function FAQ() {
   return (
-    <Section id="preguntas" aria-labelledby="titulo-preguntas">
+    <Section id="preguntas" aria-labelledby="titulo-preguntas" className={styles.section}>
       <Container>
         <div className={`${typography.reading} ${styles.content}`}>
           <h2 id="titulo-preguntas">{site.faq.heading}</h2>
